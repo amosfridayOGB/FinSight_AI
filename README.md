@@ -13,7 +13,7 @@
 ## 🌐 Live Application
 
 <p align="center">
-  <a href="https://finsight-ai.streamlit.app" target="_blank">
+  <a href="https://finsight-ai12.streamlit.app/" target="_blank">
     <img src="https://img.shields.io/badge/Live%20Demo-Streamlit-red?style=for-the-badge&logo=streamlit">
   </a>
 
